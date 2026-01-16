@@ -1,0 +1,78 @@
+/* Full screen center */
+.join-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #0f2027, #000);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Glass card */
+.join-card {
+  width: 350px;
+  padding: 30px;
+  border-radius: 16px;
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.3);
+  text-align: center;
+  animation: glow 3s infinite alternate;
+}
+
+/* Glow animation */
+@keyframes glow {
+  from {
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+  }
+  to {
+    box-shadow: 0 0 40px rgba(0, 255, 255, 0.7);
+  }
+}
+
+.title {
+  color: #00ffff;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* Inputs */
+.join-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 15px;
+}
+
+.join-card input::placeholder {
+  color: #ccc;
+}
+
+.join-card input:focus {
+  box-shadow: 0 0 10px #00ffff;
+}
+
+/* Button */
+.join-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  color: #000;
+  background: linear-gradient(90deg, #00ffff, #00ff99);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.join-card button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00ffff;
+}
